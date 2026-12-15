@@ -1,4 +1,3 @@
-# Latin-America-Transaction---Submission-11345
 # A Compact Single-Layer Independently Tunable Tri-Band Directional Antenna for Smart Roadside IoT Sensors
 
 Simulation models, parametric datasets, and experimental characterization data supporting the manuscript:
@@ -76,5 +75,16 @@ The proposed design is a single-layer, single-port tri-band directional microstr
 * **Data Plotting & Analysis:** All `.csv` files are exported in standard UTF-8 comma-separated format and can be loaded directly with Python (`pandas` / `matplotlib`), MATLAB, or OriginPro.
 
 ---
+
+## Citation
+
+If you find this design or dataset useful in your research, please cite:
+
+```bibtex
+@article{DoManh2026TriBandRoadsideIoT,
+  author  = {Do-Manh, Cuong and Nguyen-Manh, Hung and Hoang-Thi-Phuong, Thao and Alibakhshikenari, Mohammad},
+  title   = {A Compact Single-Layer Independently Tunable Tri-Band Directional Antenna for Smart Roadside IoT Sensors},
+  journal = {IEEE Latin America Transactions},
+  year    = {2026}
 }
 ```
